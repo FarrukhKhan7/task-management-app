@@ -47,16 +47,16 @@ export default function TaskCard({ task }: TaskCardProps) {
               {assignee ? assignee.name : "Unassigned"}
             </span>
           </div>
-          <div className="flex gap-2 w-full sm:w-auto">
+          <div className="flex justify-end gap-2 w-full sm:w-auto">
             <button
               onClick={() => setEdit(true)}
-              className="text-xs px-3 py-1 bg-blue-50 text-blue-600 rounded hover:bg-blue-100 active:scale-95 transition-all w-full sm:w-auto"
+              className="text-sm sm:text-xs px-3 py-1 bg-blue-50 text-blue-600 rounded hover:bg-blue-100 active:scale-95 transition-all w-auto"
             >
               Edit
             </button>
             <button
               onClick={handleDelete}
-              className="text-xs px-3 py-1 bg-red-50 text-red-600 rounded hover:bg-red-100 active:scale-95 transition-all w-full sm:w-auto"
+              className="text-sm sm:text-xs px-3 py-1 bg-red-50 text-red-600 rounded hover:bg-red-100 active:scale-95 transition-all w-auto"
             >
               Delete
             </button>
