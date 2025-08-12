@@ -18,3 +18,14 @@ export interface TaskFormProps {
   onSubmit: (task: Task) => void;
   onClose: () => void;
 }
+
+export interface TaskContextType {
+  tasks: Task[];
+  users: User[];
+  addTask: (task: Omit<Task, 'id'>) => void;
+  updateTask: (task: Task) => void;
+  deleteTask: (id: string) => void;
+  addUser: (user: Omit<User, 'id'>) => void;
+  updateUser: (user: User) => void;
+  deleteUser: (id: string) => void;
+}
