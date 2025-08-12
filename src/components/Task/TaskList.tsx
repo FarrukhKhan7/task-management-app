@@ -7,12 +7,11 @@ export default function TaskList({ adminView = false }) {
   const { tasks } = useTasks();
   const { currentUser } = useAuth();
 
-  // Define your tabs and their filters here
   const tabs = [
     {
       key: 'all',
       label: 'All Tasks',
-      filter: (task: any) => true,
+      filter: () => true,
     },
     {
       key: 'my',
