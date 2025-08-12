@@ -1,6 +1,6 @@
-# Task Management Dashboard (Frontend)
+# Task Management Dashboard (Frontend + Auth + Backend - Realtime Updates)
 
-A responsive task management system built with **Next.js**, **TypeScript**, and **Tailwind CSS**. (Frontend implementation only).
+Full Stack Task management system built with **React.js**, **TypeScript**, **Tailwind CSS**, **Firebase Auth**, **Firestore Realtime DB**.
 
 ## 🛠️ Setup
 bash
@@ -21,37 +21,36 @@ npm test
 ## 🔧 Features Implemented
 - **UI Components**
   - Task list dashboard with CRUD operations
+  - Users Management in Admin mode, Realtime user updates.
   - Responsive design (mobile → desktop)
   - Form validation
+  - Real-time status task updates with Firestore DB 
+  - Sign-in/Login/Sign-up/Forget Password with full Auth Features.
 - **State Management**
   - React Context API
   - React Query for data caching
 - **Auth/ Admin Route**
--  Created Admin Panel UI
+-  Created Admin Panel UI, user management.
+-  Implement JWT-based authentication with Firebase Auth
+-  Protect routes based on user roles (Admin/User).
 - **Testing**
   - Jest + React Testing Library
   - Test coverage for key components
-
-## ⚠️ Limitations
-- Backend not integrated for realtime auth.(uses mock data)
 
 
 ## 🚀 Deployment
 https://task-management-app-sand-one.vercel.app/
 
-**Live Demo**: [your-app.vercel.app](https://your-app.vercel.app) 
 
 ## 🛠️ Tech Stack
 | Category       | Technologies Used |
 |----------------|-------------------|
-| Framework      | Next.js 15        |
+| Framework      | React JS          |
 | Language       | TypeScript        |
 | Styling        | Tailwind CSS      |
-| State Management | Context API + React Query |
+| State Management | Context API     |
 | Testing        | Jest + RTL        |
-
-## 🔜 Future Improvements
-- [ ] Connect Backend for auth & real-time updates
+| Backend/Auth   | Firebase          |
 
 
 ## 📝 License
